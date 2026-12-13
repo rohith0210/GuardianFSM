@@ -1,4 +1,4 @@
-# GuardianFSM — Runtime Hardware Trojan Detection System(evrything related to this project in above file check them out!!*)
+# GuardianFSM — Runtime Hardware Trojan Detection System(everything related to this project in above file check them out!!*)
 
 **GuardianFSM** is a low-cost, real-time hardware security monitor built to detect physical circuit tampering and Hardware Trojans during live operation. It pairs a discrete **74LS-series Ring Oscillator Physical Unclonable Function (RO-PUF)** with a **50 MHz Altera MAX II EPM240T100C5N CPLD** running a 6-state Verilog Finite State Machine (`guardian_fsm.v`) and an **Arduino Uno R3** serial telemetry bridge.
 
