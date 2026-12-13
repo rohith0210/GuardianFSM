@@ -2,7 +2,7 @@
 
 **GuardianFSM** is a low-cost, real-time hardware security monitor built to detect physical circuit tampering and Hardware Trojans during live operation. It pairs a discrete **74LS-series Ring Oscillator Physical Unclonable Function (RO-PUF)** with a **50 MHz Altera MAX II EPM240T100C5N CPLD** running a 6-state Verilog Finite State Machine (`guardian_fsm.v`) and an **Arduino Uno R3** serial telemetry bridge.
 
-![GuardianFSM Hardware Prototype](media/prototype.jpg)
+![GuardianFSM Hardware Prototype](<img width="1546" height="672" alt="mini4" src="https://github.com/user-attachments/assets/c52b8f25-ba3e-43ce-98c3-495c20378e3d" />)
 
 ---
 
